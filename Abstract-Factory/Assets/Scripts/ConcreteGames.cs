@@ -51,6 +51,36 @@ public class ClaireObscure : IRPG
         return Resources.Load<Sprite>("expedition33");
     }
 }
+public class Celeste : IPlatformer
+{
+    public string GetBestLevel()
+    {
+        return "Best Level: Mirror Temple";
+    }
+    public Sprite GetCover()
+    {
+        return Resources.Load<Sprite>("celeste");
+    }
+
+}
+
+//AAA
+public class Ratchet : IPlatformer
+{
+    public string GetBestLevel()
+    {
+        return "Best Level: Savali";
+    }
+    public Sprite GetCover()
+    {
+        return Resources.Load<Sprite>("rnc");
+    }
+
+}
+
+//OLD
+
+
 //inde
 public class CaveStory : IPlatformer
 {
@@ -64,16 +94,68 @@ public class CaveStory : IPlatformer
     }
 
 }
-//AAA
-public class Ratchet : IPlatformer
+
+//inde
+public class Touhou : IShooter
 {
-    public string GetBestLevel()
+    public string GetBestGun()
     {
-        return "Best Level: Savali";
+        return "Best \"Gun\": Bomb";
     }
     public Sprite GetCover()
     {
-        return Resources.Load<Sprite>("rnc");
+        return Resources.Load<Sprite>("touhou");
+    }
+
+}
+//AAA
+public class Doom : IShooter
+{
+
+    public string GetBestGun()
+    {
+        return "Best Gun: BFG 9000";
+    }
+    public Sprite GetCover()
+    {
+        return Resources.Load<Sprite>("doom");
+    }
+}
+//inde
+public class YumeNikki : IRPG
+{
+    public string GetBestCharacter()
+    {
+        return "Best Character: Uboa";
+    }
+    public Sprite GetCover()
+    {
+        return Resources.Load<Sprite>("yume");
+    }
+
+}
+//AAA
+public class FinalFantasyVI : IRPG
+{
+    public string GetBestCharacter()
+    {
+        return "Best Character: Terra Branford";
+    }
+    public Sprite GetCover()
+    {
+        return Resources.Load<Sprite>("ffvi");
+    }
+}
+//AAA
+public class Sonic2 : IPlatformer
+{
+    public string GetBestLevel()
+    {
+        return "Best Level: Chemical Plant";
+    }
+    public Sprite GetCover()
+    {
+        return Resources.Load<Sprite>("s2");
     }
 
 }

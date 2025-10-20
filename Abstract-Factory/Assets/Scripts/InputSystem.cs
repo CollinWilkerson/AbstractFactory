@@ -9,6 +9,8 @@ public class InputSystem : MonoBehaviour
     [SerializeField] TMP_Dropdown genreDropdown;
 
     GameType gameType = GameType.none;
+    AbstractAbstractFactory factoryFactory;
+    int inde = -1;
     AbstractFactory factory;
 
     public void OnTypeChange()
@@ -30,26 +32,45 @@ public class InputSystem : MonoBehaviour
         CheckDisplay();
     }
 
-    public void OnSelectFactory(int type)
+    public void OnSelectFactoryFactory(int type)
     {
         switch (type)
         {
             case 0:
-                factory = new AAAFactory();
+                factoryFactory = new OldFactoryFactory();
                 break;
             case 1:
-                factory = new IndeFactory() ;
+                factoryFactory = new NewFactoryFactory();
                 break;
         }
         CheckDisplay();
     }
 
+    public void OnSelectFactory(int type)
+    {
+        inde = type;
+        CheckDisplay();
+    }
+
     private void CheckDisplay()
     {
-        if (factory == null)
+        if (factoryFactory == null || inde == -1)
         {
             return;
         }
+        if(inde == 1)
+        {
+            factory = factoryFactory.SelectIndeFactory();
+            DisplayGame();
+            return;
+        }
+        factory = factoryFactory.SelectAAAFactory();
+        DisplayGame();
+    }
+
+    private void DisplayGame()
+    {
+
         if (gameType == GameType.Shooter)
         {
             IShooter shooter = factory.SelectShooter();
