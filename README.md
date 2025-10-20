@@ -2,8 +2,12 @@
 
 **PLAY AT:** https://collinwilkerson.github.io/AbstractFactory/
 
-Best experienced in full screen
+UI Should be fixed (for 16:9)
 
-Inde and AAA concrete factories
+Old and New Factory Factories
 
-spawns based on genre and budget, select both to generate a game
+OldInde and OldAAA and NewInde and NewAAA concrete factories
+
+spawns based on genre, age, and budget, select all 3 to generate a game
+
+~~collect my pages~~
